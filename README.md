@@ -7,6 +7,7 @@ Juego de acción en 3D con vista desde arriba. Se juega en el navegador, con tec
 - **Oleadas:** tú solo contra enemigos cada vez más duros.
 - **Duelo:** 5 contra 5 con bots.
 - **Cooperativo:** de 2 a 4 amigos por internet. Uno crea la sala y los demás entran con su código de 4 letras.
+- **Voz en el cooperativo:** botones para abrir o cerrar tu micrófono y para oír o silenciar a los demás. El micrófono empieza siempre cerrado.
 
 El progreso se guarda en tu propio navegador. El cooperativo usa el servicio gratuito de PeerJS para conectar a los jugadores entre sí.
 
