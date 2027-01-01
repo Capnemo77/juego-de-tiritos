@@ -14,4 +14,6 @@ El progreso se guarda en tu propio navegador. El cooperativo usa el servicio gra
 
 El juego está en `index.html` y los personajes en `personas.js`; los dos archivos tienen que ir juntos. Las caras, los cuerpos, el pelo y la ropa son de [MakeHuman](http://www.makehumancommunity.org/) (dominio público, CC0). `index.html` incluye las librerías three.js y PeerJS (licencia MIT) y la tipografía Saira Semi Condensed (licencia SIL Open Font).
 
+El mapa de Málaga está hecho con datos reales de la ciudad: © colaboradores de [OpenStreetMap](https://www.openstreetmap.org/copyright) (licencia ODbL) y [Overture Maps Foundation](https://overturemaps.org/).
+
 Juego original, sin relación con ninguna otra saga o marca.
